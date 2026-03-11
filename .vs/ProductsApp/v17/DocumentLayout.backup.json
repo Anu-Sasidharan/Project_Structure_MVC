@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\351353\\source\\repos\\ProductsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|c:\\users\\351353\\source\\repos\\productsapp\\productsapp\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EC46DBD-B32D-42C9-9D39-875D36AB1A26}|ProductsApp\\ProductsApp.csproj|solutionrelative:productsapp\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProductsApp\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "ProductsApp\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:58:55.548Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "ProductsApp\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:03:52.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Services\\ProductService.cs",
+              "RelativeToolTip": "ProductsApp\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:03:45.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ProductsApp\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:01:55.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "ProductsApp\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:01:40.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Program.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Program.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Program.cs",
+              "RelativeToolTip": "ProductsApp\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwBUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:52:49.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProductsApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:51:57.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductsApp\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:13:23.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Models\\Product.cs",
+              "RelativeToolTip": "ProductsApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:50:30.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProductsApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\ProductsApp\\ProductsApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProductsApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:13:48.126Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
